@@ -1,0 +1,36 @@
+.carousel-item {
+  height: 500px;
+}
+
+.carousel-inner {
+  height: 500px;
+}
+.carousel-item img {
+    object-fit: cover; 
+    height: 500px; 
+
+    filter: brightness(0.8) contrast(1.1); 
+}
+
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.carousel-caption p {
+    font-size: 1rem;
+    color: #ddd;
+}
+
+.carousel-inner img {
+  height: 100%;
+  object-fit: contain;
+  background: #9eaf9c;  
+}
+
+footer{
+  background: #9eaf9c;
+
+}
